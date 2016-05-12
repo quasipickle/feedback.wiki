@@ -1,7 +1,7 @@
 Feedback can be used solely by creating messages and retrieving messages - with no setup needed.  It is recommended however, that you add some functionality to your base controller, to reduce some of the overhead that comes with reporting errors to users.
 
 ### Base controller ###
-Most projects' controllers extend from a base class.  One magic method Phalcon provides in it's `\Phalcon\Mvc\Controller` class (which all Phalcon controllers extend) is `beforeExecuteRoute()`.  The code in this method is run before any action method is run.  In that method, put this code:
+Most projects' controllers extend from a base class.  One magic method Phalcon provides in its `\Phalcon\Mvc\Controller` class (which all Phalcon controllers extend) is `beforeExecuteRoute()`.  The code in this method is run before any action method is run.  In that method, put this code:
 
 ```php
 Feedback::setToFlashed();
