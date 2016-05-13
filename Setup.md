@@ -1,2 +1,0 @@
-# Setup #
-Getting Feedback incorporated into your project is pretty straightforward.  First you need to [make the class available to your project](https://github.com/quasipickle/feedback/wiki/Include-in-your-project), then incorporate Feedback's functionality into your project's flow. 
