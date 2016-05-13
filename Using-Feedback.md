@@ -77,9 +77,9 @@ Feedback::getError('user')
 Would return the message "_User error_"
 
 ```php
-Feedback::get('user');
+Feedback::get('.user');
 ```
-Would return the messages "_User error_","_User success_"
+Would return the messages "_User error_","_User success_".  Note the selector starts with a period - which indicates a namespace.  If that period wasn't there, this method call would return all messages of type 'user' (there are none in this example)
 
 #3. Checking if messages exist#
 `Feedback::has();` can be used to determine if messages have been set.  You can pass a selector to `has()` to check particular types or namespaces:
