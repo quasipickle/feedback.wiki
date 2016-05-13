@@ -34,7 +34,10 @@ Feedback::getSuccess();
 Feedback::getFoo();
 ```
 
-To retrieve all messages regardless of type, simply call `Feedback::get();`
+To retrieve all messages regardless of type, simply call
+```php
+Feedback::get();
+```
 
 ##Retrieving namespaced messages##
 Namespaced messages can be retrieved by passing the namespace string as the first parameter:
@@ -48,7 +51,10 @@ Conversely, if you want to retrieve all messages of a type that are **not** in a
 Feedback::getError('!user');
 ```
 
-To retrieve all messages in a namespace, regardless of type, simply call `Feedback::get('!yournamespace');`
+To retrieve all messages in a namespace, regardless of type, simply call 
+```php
+Feedback::get('!yournamespace');
+```
 
 ### Further examples ###
 Let's say you've created the following messages:
