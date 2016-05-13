@@ -11,7 +11,7 @@ $this->view->Feedback = new Feedback();
 This code _imports_ any messages that were flashed (ie: stored in a session) on the previous page load.  It also assigns a view variable of Feedback.  Since Feedback is accessed with static methods, you can continue to use Feedback in your action and models, and all generated messages will be available in your view.
 
 ### Outputing messages ###
-Your free to output Feedback messages in any manner you wish. Messages can be a little cumbersome to output (nature of the beast), so it is recommended to make a partial view that does just that, which you can include whenever you need to output messages.  One example implementation in Volt syntax is below.
+You're free to output Feedback messages in any manner you wish. Messages can be a little cumbersome to output (nature of the beast), so it is recommended to make a partial view that does just that, which you can include whenever you need to output messages.  One example implementation in Volt syntax is below.
 
 ```volt
 {% if Feedback.has('success') %}
