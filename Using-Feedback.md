@@ -1,4 +1,4 @@
-1. [Creating messages](#1. Creating messages)
+1. [Creating messages](#1-creating-messages)
 2. Retrieving messages
 3. Checking if messages exist
 4. Flashing messages
