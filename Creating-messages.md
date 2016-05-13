@@ -1,4 +1,3 @@
-#1. Creating messages#
 Creating a message is as simple as:
 
 ```php
