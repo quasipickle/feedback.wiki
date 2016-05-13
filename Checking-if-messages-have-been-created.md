@@ -15,3 +15,4 @@ Feedback::has('.user');
 
 /* Checks if any message of the type "error" NOT in the "user" namespace have been set */
 Feedback::has('error!user');
+```
