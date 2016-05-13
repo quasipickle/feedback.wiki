@@ -1,4 +1,3 @@
-#2. Retrieving messages#
 Messages of any type can be retrieved by prepending `get` to the type.  For example:
 
 ```php
