@@ -1,8 +1,8 @@
 1. [Creating messages](#1-creating-messages)
-2. Retrieving messages
-3. Checking if messages exist
-4. Flashing messages
-5. Importing messages from \Phalcon\Mvc\Model
+2. [Retrieving messages](#2-retrieving-messages)
+3. [Checking if messages exist](#3-checking-if-messages-exist)
+4. [Flashing messages](#4-flashing-messages)
+5. [Importing messages from \Phalcon\Mvc\Model](#5-importing-messages-from-phalconmvcmodel)
 
 ***
 
