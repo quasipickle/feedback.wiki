@@ -9,4 +9,4 @@
 * [Retrieving messages](/quasipickle/feedback/wiki/Retrieving-messages)
 * [Checking if messages have been created](/quasipickle/feedback/wiki/Checking-if-messages-have-been-created)
 * [Flashing messages](/quasipickle/feedback/wiki/Flashing-messages)
-* [Importing messages from \Phalcon\Mvc\Model] (/quasipickle/feedback/wiki/Importing-messages-from-Importing-messages-from-\Phalcon\Mvc\Model)
+* [Importing messages from \Phalcon\Mvc\Model] (/quasipickle/feedback/wiki/Importing-messages-from-Importing-messages-from-\\Phalcon\\Mvc\\Model)
