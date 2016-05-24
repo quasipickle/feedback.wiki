@@ -51,4 +51,4 @@ Would return the message "_User error_"
 ```php
 Feedback::get('.user');
 ```
-Would return the messages "_User error_","_User success_".  Note the selector starts with a period - which indicates a namespace.  If that period wasn't there, this method call would return all messages of type 'user' (there are none in this example)
+Would return the messages "_User error_","_User success_".  **Note the selector starts with a period** - which indicates a namespace.  If that period wasn't there, this method call would return all messages of type 'user' (there are none in this example)
