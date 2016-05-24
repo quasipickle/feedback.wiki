@@ -25,7 +25,7 @@ Feedback::getError('!user');
 
 To retrieve all messages in a namespace, regardless of type, simply call 
 ```php
-Feedback::get('!yournamespace');
+Feedback::get('yournamespace');
 ```
 
 ### Further examples ###
