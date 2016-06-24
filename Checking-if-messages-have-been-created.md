@@ -7,12 +7,15 @@ Feedback::has();
 /* checks if any messages of type "error" have been set */
 Feedback::has('error'); 
 
-/* Checks if any messages of type "error", with the "user" namespace have been set */
+/* Checks if any messages of type "error", with the "user" 
+   namespace have been set */
 Feedback::has('error.user');
 
-/* Checks if any message of any type, with the "user" namespace have been set */
+/* Checks if any message of any type, with the "user" 
+   namespace have been set */
 Feedback::has('.user');
 
-/* Checks if any message of the type "error" NOT in the "user" namespace have been set */
+/* Checks if any message of the type "error" NOT in the "user" 
+   namespace have been set */
 Feedback::has('error!user');
 ```
