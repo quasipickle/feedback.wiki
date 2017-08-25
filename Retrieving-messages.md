@@ -11,7 +11,7 @@ To retrieve all messages regardless of type, simply call
 Feedback::get();
 ```
 
-##Retrieving namespaced messages##  
+## Retrieving namespaced messages ##  
 Namespaced messages can be retrieved by passing the namespace string as the first parameter:
 
 ```php
