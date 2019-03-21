@@ -21,6 +21,7 @@ Conversely, if you want to retrieve all messages of a type that are **not** in a
 
 ```php
 Feedback::getError('!user');
+Feedback::getError('!*'); // This will return all error messages without ANY namespace
 ```
 
 To retrieve all messages in a namespace, regardless of type, simply call 
@@ -52,3 +53,8 @@ Would return the message "_User error_"
 Feedback::get('.user');
 ```
 Would return the messages "_User error_","_User success_".  **Note the selector starts with a period** - which indicates a namespace.  If that period wasn't there, this method call would return all messages of type 'user' (there are none in this example)
+
+```php
+Feedback::get('error!*');
+```
+Would return the message "_Basic error_"
