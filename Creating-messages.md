@@ -7,7 +7,8 @@ Feedback::foo('Bar');
 ```
 To create a message of any type (ex: "error", "success", "foo"), simply call that method.  Feedback's `__callStatic()` magic method then creates your message of that type.
 
-##Namespacing messages##
+## Namespacing messages
+
 You may want to namespace messages so you can display them in different places, or do different things with them. To namespace a message, pass the namespace as the first argument, and your message as the second.  For example:
 ```php
 Feedback::error('technical','Database could not be contacted due to error #5733');
